@@ -317,6 +317,13 @@ Gerlich, M. AI Tools in Society: Impacts on Cognitive Offloading and
 the Future of Critical Thinking. Societies 2025, 15, 6.
 <https://doi.org/10.3390/soc15010006>
 
+Lee, H.-P. (Hank), Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S.,
+Banks, R., & Wilson, N. (2025). The Impact of Generative AI on Critical
+Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects
+From a Survey of Knowledge Workers. Proceedings of the 2025 CHI Conference
+on Human Factors in Computing Systems.
+<https://doi.org/10.1145/3706598.3713778>
+
 <https://arxiv.org/pdf/2403.12108>
 
 <https://www.nber.org/papers/w31679>
